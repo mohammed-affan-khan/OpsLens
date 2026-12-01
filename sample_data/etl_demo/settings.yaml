@@ -1,0 +1,3 @@
+# Synthetic example. The runner does not read this file automatically.
+max_attempts: 3
+base_delay_seconds: 0.5

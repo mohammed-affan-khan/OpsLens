@@ -1,0 +1,19 @@
+data_dir: data
+ollama_url: http://127.0.0.1:11434
+small_model: qwen3:1.7b
+strong_model: qwen3:1.7b
+embedding_model: nomic-embed-text:v1.5
+num_ctx: 8192
+max_context_chars: 14000
+model_timeout: 120
+run_timeout: 420
+max_tool_calls: 8
+top_k: 6
+offline: true
+trusted_domains: [docs.teradata.com, docs.python.org]
+# Exact pages the agent may fetch; add only pages you are authorized to download.
+approved_urls: []
+max_upload_mb: 50
+max_expanded_mb: 150
+max_repo_files: 3000
+max_file_bytes: 1000000

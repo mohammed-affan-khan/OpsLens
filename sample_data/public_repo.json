@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/python-bonobo/bonobo",
+  "commit": "feb7ec850566ca3c2ccc139610201dbd237d6083",
+  "license": "Apache-2.0",
+  "archive_url": "https://codeload.github.com/python-bonobo/bonobo/zip/feb7ec850566ca3c2ccc139610201dbd237d6083",
+  "archive_sha256": "77a23a788a0a74ec7aa8d187580d8cbdeca4fa78724547d671718d682cd43676",
+  "purpose": "Static analysis only; no dependencies installed or source executed",
+  "relation_to_teradata": "No integration assumed or demonstrated"
+}

@@ -1,0 +1,55 @@
+{
+  "build_date": "2026-11-09",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.39",
+  "pytest": {
+    "tests": "57",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "22.339"
+  },
+  "lint": "passed",
+  "bytecode_compile": "passed",
+  "pip_check": "passed",
+  "windows_dependencies": {
+    "resolver": "uv pip compile",
+    "target": "CPython 3.12 Windows x86_64",
+    "packages": 123,
+    "resolved": true,
+    "executed_on_windows": false
+  },
+  "real_ollama_inference_tested": false,
+  "real_semantic_embeddings_tested": false,
+  "live_teradata_ingestion_tested": false,
+  "actual_versions": {
+    "langgraph": "1.2.20",
+    "chromadb": "1.5.9",
+    "streamlit": "1.67.0",
+    "httpx": "0.28.1",
+    "pydantic": "2.14.3",
+    "pytest": "9.2.0",
+    "ruff": "0.17.4"
+  },
+  "fixture_results": {
+    "timestamp_utc": "2026-11-09T10:53:25.068572+00:00",
+    "mode": "deterministic_fixture_no_real_inference",
+    "embedding_model": "test-hash-v1",
+    "cases": 20,
+    "source_recall_at_6_per_namespace": 0.96875,
+    "routing_accuracy": 1.0,
+    "real_inference_executed": false,
+    "citation_accuracy": null,
+    "groundedness": null,
+    "agent_task_completion": null,
+    "notes": "Source recall is not chunk recall. Cross-source cases pool up to 6 hits from each namespace. Citation entailment, groundedness and task completion require human review. Fixture latency is not model inference latency."
+  },
+  "public_repo": {
+    "commit": "feb7ec850566ca3c2ccc139610201dbd237d6083",
+    "eligible_files": 217,
+    "skipped_files": 55,
+    "chunks": 1439,
+    "python_definitions": 1005,
+    "python_parse_errors": 0
+  }
+}

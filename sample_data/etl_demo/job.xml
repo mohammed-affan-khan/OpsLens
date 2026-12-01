@@ -1,0 +1,1 @@
+<job name="synthetic-example"><retry max_attempts="3" /></job>
